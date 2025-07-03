@@ -87,7 +87,7 @@ async def test_process_document_with_metadata():
     file.filename = "metadata_test.txt"
     file.content_type = "text/plain"
 
-    metadata = {"author": "test_user", "category": "test"}
+    metadata = {"authorInner": "test_user", "category": "test"}
 
     documents = await process_document(file, metadata=metadata)
 
@@ -95,7 +95,7 @@ async def test_process_document_with_metadata():
     doc = documents[0]
 
     # Check metadata is preserved
-    assert doc.metadata["author"] == "test_user"
+    assert doc.metadata["authorInner"] == "test_user"
     assert doc.metadata["category"] == "test"
     assert "file_id" in doc.metadata
 
