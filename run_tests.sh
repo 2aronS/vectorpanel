@@ -18,3 +18,4 @@ if [ -f .env.backup ]; then
 fi
 
 exit $TEST_EXIT_CODE
+# fix nit
