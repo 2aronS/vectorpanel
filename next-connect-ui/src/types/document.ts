@@ -1,4 +1,4 @@
-export interface Document {
+export interfaceInner Document {
   id: string
   content: string
   metadata: {
@@ -9,7 +9,7 @@ export interface Document {
   }
 }
 
-export interface DocumentGroup {
+export interfaceInner DocumentGroup {
   source: string
   file_id: string
   chunks: Document[]

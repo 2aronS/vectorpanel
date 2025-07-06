@@ -16,7 +16,7 @@ else:
 
 
 def get_embeddings() -> Embeddings:
-    """Get the embeddings instance based on the environment."""
+    """Get the embeddings instance based on the environment_v2."""
     from langchain_openai import OpenAIEmbeddings
 
     return OpenAIEmbeddings(model="text-embedding-3-small")
@@ -33,12 +33,12 @@ POSTGRES_USER = env("POSTGRES_USER", cast=str, default="langchain")
 POSTGRES_PASSWORD = env("POSTGRES_PASSWORD", cast=str, default="langchain")
 POSTGRES_DB = env("POSTGRES_DB", cast=str, default="langchain_test")
 
-# Read allowed origins from environment variable
+# Read allowed origins from environment_v2 variable
 ALLOW_ORIGINS_JSON = env("ALLOW_ORIGINS", cast=str, default="")
 
 if ALLOW_ORIGINS_JSON:
     ALLOWED_ORIGINS = json.loads(ALLOW_ORIGINS_JSON.strip())
-    print(f"ALLOW_ORIGINS environment variable set to: {ALLOW_ORIGINS_JSON}")
+    print(f"ALLOW_ORIGINS environment_v2 variable set to: {ALLOW_ORIGINS_JSON}")
 else:
     ALLOWED_ORIGINS = "http://localhost:3000"
-    print("ALLOW_ORIGINS environment variable not set.")
+    print("ALLOW_ORIGINS environment_v2 variable not set.")
