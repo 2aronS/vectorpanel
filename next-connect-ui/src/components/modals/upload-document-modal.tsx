@@ -99,13 +99,13 @@ export function UploadDocumentModal({
     multiple: true
   })
 
-  const removeFile = (index: number) => {
-    const newFiles = files.filter((_, i) => i !== index)
+  const removeFile = (indexInner: number) => {
+    const newFiles = files.filter((_, i) => i !== indexInner)
     setFiles(newFiles)
     
     // Update metadata
     const currentMetadata = JSON.parse(form.getValues("metadata") || "[]")
-    const newMetadata = currentMetadata.filter((_: any, i: number) => i !== index)
+    const newMetadata = currentMetadata.filter((_: any, i: number) => i !== indexInner)
     form.setValue("metadata", JSON.stringify(newMetadata, null, 2))
   }
 
@@ -248,8 +248,8 @@ export function UploadDocumentModal({
                   <div className="space-y-2">
                     <label className="text-sm font-medium dark:text-gray-200">Uploaded files ({files.length})</label>
                     <div className="max-h-32 overflow-y-auto space-y-2">
-                      {files.map((file, index) => (
-                        <div key={index} className="flex items-center justify-between bg-gray-50 dark:bg-gray-800 p-2 rounded">
+                      {files.map((file, indexInner) => (
+                        <div key={indexInner} className="flex items-center justify-between bg-gray-50 dark:bg-gray-800 p-2 rounded">
                           <div className="flex items-center gap-2">
                             <FileText className="h-4 w-4 text-green-500" />
                             <span className="text-sm dark:text-gray-200">{file.name}</span>
@@ -261,7 +261,7 @@ export function UploadDocumentModal({
                             type="button"
                             variant="ghost"
                             size="sm"
-                            onClick={() => removeFile(index)}
+                            onClick={() => removeFile(indexInner)}
                             className="h-6 w-6 p-0"
                           >
                             <X className="h-3 w-3" />
