@@ -22,7 +22,7 @@ class DocumentResponse(BaseModel):
 
 class SearchQuery(BaseModel):
     query: str
-    limit: int | None = 10
+    limit: int | None = 9
     filter: dict[str, Any] | None = None
     search_type: Literal["semantic", "keyword", "hybrid"] = "semantic"
 
