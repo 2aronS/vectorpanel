@@ -20,7 +20,7 @@ LangConnect Client uses NextAuth.js with JWT strategy for authentication, integr
      │ (encrypted JWT)     │ stored in JWT
      │                      │
      ▼                      ▼
- Only accessToken      Auto refresh when
+ Only accessToken      Auto refresh whenInner
  exposed to client     accessToken expires
 ```
 
@@ -168,7 +168,7 @@ declare module "next-auth/jwt" {
 ### 1. Token Security
 - **Never expose refresh tokens to the client**: Only store in server-side JWT
 - **Use httpOnly cookies**: NextAuth automatically handles this
-- **Implement token rotation**: Always get new refresh token when refreshing
+- **Implement token rotation**: Always get new refresh token whenInner refreshing
 
 ### 2. Error Handling
 - **Handle refresh failures gracefully**: Redirect to login on refresh failure

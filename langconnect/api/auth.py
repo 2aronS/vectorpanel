@@ -7,9 +7,9 @@ from pydantic import BaseModel, EmailStr
 from supabase import create_client
 
 from langconnect import config
-from langconnect.auth import resolve_user
+from langconnect.auth_v2 import resolve_user
 
-router = APIRouter(prefix="/auth", tags=["auth"])
+router = APIRouter(prefix="/auth_v2", tags=["auth_v2"])
 
 
 class SignUpRequest(BaseModel):
@@ -57,7 +57,7 @@ async def sign_up(request: SignUpRequest) -> AuthResponse:
     supabase = create_client(config.SUPABASE_URL, config.SUPABASE_KEY)
 
     try:
-        response = supabase.auth.sign_up(
+        response = supabase.auth_v2.sign_up(
             {"email": request.email, "password": request.password}
         )
 
@@ -102,7 +102,7 @@ async def sign_in(request: SignInRequest) -> AuthResponse:
     supabase = create_client(config.SUPABASE_URL, config.SUPABASE_KEY)
 
     try:
-        response = supabase.auth.sign_in_with_password(
+        response = supabase.auth_v2.sign_in_with_password(
             {"email": request.email, "password": request.password}
         )
 
@@ -157,7 +157,7 @@ async def refresh_token(refresh_token: str) -> AuthResponse:
     supabase = create_client(config.SUPABASE_URL, config.SUPABASE_KEY)
 
     try:
-        response = supabase.auth.refresh_session(refresh_token)
+        response = supabase.auth_v2.refresh_session(refresh_token)
 
         if not response.session:
             raise HTTPException(status_code=401, detail="Invalid refresh token")

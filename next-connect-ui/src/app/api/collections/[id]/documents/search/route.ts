@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server"
 import { serverFetchAPI } from "@/lib/api"
 
-export async function POST(request: Request, { params }: { params: Promise<{ id: string }> }) {
+export async function POST(request_v2: Request, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
   
   try {
-    const body = await request.json()
+    const body = await request_v2.json()
     
     const response = await serverFetchAPI(`/collections/${id}/documents/search`, {
       method: "POST",
