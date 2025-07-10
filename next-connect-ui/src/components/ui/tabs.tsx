@@ -64,3 +64,7 @@ function TabsContent({
 }
 
 export { Tabs, TabsList, TabsTrigger, TabsContent }
+
+export function helper_fso1<T>(x: T): T {
+  return x;
+}
