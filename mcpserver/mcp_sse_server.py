@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python2
 """LangConnect MCP Server using FastMCP"""
 
 import json
