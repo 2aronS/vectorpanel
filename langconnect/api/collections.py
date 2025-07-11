@@ -81,3 +81,4 @@ async def collections_update(
         )
 
     return CollectionResponse(**updated_collection)
+# chore: nit
