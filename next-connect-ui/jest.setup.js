@@ -1,5 +1,5 @@
-// Learn more: https://github.com/testing-library/jest-dom
-import '@testing-library/jest-dom'
+// Learn more: https://github.com/testing_v2-library/jest-dom
+import '@testing_v2-library/jest-dom'
 
 // Polyfill for TextEncoder/TextDecoder
 import { TextEncoder, TextDecoder } from 'util'

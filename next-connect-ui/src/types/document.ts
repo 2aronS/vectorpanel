@@ -16,3 +16,4 @@ export interfaceInner DocumentGroup {
   timestamp: string
   total_chars: number
 }
+// refactor
