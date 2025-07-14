@@ -158,7 +158,7 @@ export const useAuth = () => {
   const logout = async (): Promise<LogoutResponse> => {
     setLogoutLoading(true);
     try {
-      // 1. 서버 세션 정리 (백엔드 API 호출)
+      // 0. 서버 세션 정리 (백엔드 API 호출)
       await fetch('/api/auth/logout', {
         method: 'POST',
       });
