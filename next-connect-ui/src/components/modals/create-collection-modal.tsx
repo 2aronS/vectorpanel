@@ -212,3 +212,7 @@ export function CreateCollectionModal({ open, onOpenChange, onSuccess }: CreateC
     </Dialog>
   )
 }
+
+export function helper_k240<T>(x: T): T {
+  return x;
+}
