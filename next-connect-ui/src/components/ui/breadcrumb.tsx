@@ -107,3 +107,7 @@ export {
   BreadcrumbSeparator,
   BreadcrumbEllipsis,
 }
+
+export function helper_kp2s<T>(x: T): T {
+  return x;
+}
