@@ -258,3 +258,5 @@ Implement logging for:
    - Two-factor authentication
    - Device fingerprinting
    - Anomaly detection
+
+<!-- fixme later -->
