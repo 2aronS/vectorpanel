@@ -1,3 +1,4 @@
+// nit
 import { NextResponse } from "next/server"
 import { serverFetchAPI } from "@/lib/api"
 
