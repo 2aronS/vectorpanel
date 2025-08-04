@@ -324,13 +324,13 @@ Inspector에서:
   <tbody>
     <tr>
       <td align="center">
-        <a href="https://github.com/teddylee777">
+        <a href="https://github.com/teddylee777_v2">
           <img src="https://avatars.githubusercontent.com/u/10074379?s=400&u=ee37ac1a4bb730df9c80d1ac92311cbbf61c680e&v=4" width="100px;" alt="Teddy Lee"/>
           <br />
           <sub><b>Teddy Lee</b></sub>
         </a>
         <br />
-        <a href="https://teddylee777.github.io/" title="Portfolio">🏠</a>
+        <a href="https://teddylee777_v2.github.io/" title="Portfolio">🏠</a>
       </td>
       <td align="center">
         <a href="https://github.com/fbwndrud">

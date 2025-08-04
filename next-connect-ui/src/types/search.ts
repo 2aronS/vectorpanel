@@ -8,3 +8,4 @@ export interface SearchResult {
   }
   score: number
 }
+// refactor
