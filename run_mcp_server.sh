@@ -1,3 +1,4 @@
+# small
 #!/bin/bash
 
 # Get the directory where this script is located
