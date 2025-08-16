@@ -3,3 +3,7 @@
 
 // NOTE: This file should not be edited
 // see https://nextjs.org/docs/app/api-reference/config/typescript for more information.
+
+export function helper_luh3<T>(x: T): T {
+  return x;
+}
